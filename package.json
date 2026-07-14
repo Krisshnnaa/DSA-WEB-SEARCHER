@@ -10,9 +10,20 @@
   },
   "author": "krishna",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "cheerio": "^1.2.0",
-    "puppeteer": "^25.3.0"
-  }
+    "express": "^5.2.1",
+    "natural": "^8.1.1",
+    "puppeteer": "^25.3.0",
+    "stopword": "^3.1.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Krisshnnaa/DSA-WEB-SEARCHER.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Krisshnnaa/DSA-WEB-SEARCHER/issues"
+  },
+  "homepage": "https://github.com/Krisshnnaa/DSA-WEB-SEARCHER#readme",
+  "description": ""
 }
